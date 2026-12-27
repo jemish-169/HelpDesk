@@ -1,13 +1,25 @@
-# HelpDesk : An Ticketing app to manage Hardware/Software issues by tickets in organization.
+# HelpDesk
 
-## App Features :
-- **Create** - All user in organization can create ticket by giving Title, Categoty, Priority and Description.
-- **Edit** - Normal users can only edit it's Title, Categoty, Priority and Description, while admin can change status and assign ticket in organization by giving email too.
-- **Delete** - All user can delete tickets which is create by own, when admin can delete any ticket.
-- **Updated ticket** - Updated ticket will be visible on user and admin side.
--  **Email Notification** - Automatically email will sent to admin when new ticket is created. Users will get notified by mail when ticket is in action mode.  
+Microsoft Power Apps ticketing app for tracking hardware and software support issues inside an organization.
 
-## Screenshots  
+## Features
+
+- Create tickets with title, category, priority, and description.
+- Standard users can edit and delete their own tickets; admins can update status, assign tickets by email, and delete any ticket.
+- Updates appear on both user and admin home screens.
+- Power Automate sends email notifications when a ticket is created or changes status.
+
+## Tech stack
+
+- Microsoft Power Platform (Power Apps Canvas App: `Help Desk.msapp`)
+- SharePoint (ticket storage)
+- Power Automate (email notifications)
+
+## Setup
+
+Import `Help Desk.msapp` into Power Apps Studio and connect it to your SharePoint ticket list and Power Automate notification flow.
+
+## Screenshots
 
 <table>
   <tr>
